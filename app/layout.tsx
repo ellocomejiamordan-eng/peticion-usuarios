@@ -11,7 +11,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
     >
-      <body>{children}</body>
+      <body>
+        <header className="bg-black/70 backdrop-blur-[2px] flex justify-center items-center w-full h-[15vh] text-white fixed z-50">
+          <h1>NBA</h1>
+        </header>
+        {children}
+      </body>
     </html>
   );
 }
